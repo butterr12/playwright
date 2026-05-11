@@ -1,0 +1,33 @@
+{
+  "name": "uvle-downloader",
+  "version": "1.0.0",
+  "description": "UVLe file downloader desktop app",
+  "main": "app/main.js",
+  "scripts": {
+    "start": "electron app/main.js",
+    "build": "electron-builder --win"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "playwright": "^1.59.1"
+  },
+  "devDependencies": {
+    "electron": "^36.3.1",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "ph.upd.uvle.downloader",
+    "productName": "UVLe Downloader",
+    "files": [
+      "app/**/*",
+      "node_modules/**/*"
+    ],
+    "win": {
+      "target": "zip"
+    }
+  }
+}

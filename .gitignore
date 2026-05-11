@@ -1,0 +1,7 @@
+.env
+auth.json
+downloads/
+node_modules/
+.claude
+*.png
+dist/
